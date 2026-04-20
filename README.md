@@ -2,6 +2,8 @@ Project URL https://roadmap.sh/projects/stories-feature
 
 Project demo https://nastassja-dev.github.io/24hr-Story-Feature/
 
+___
+
 # About 24hr-Story-Feature 
 
 The project goal is to allow a user to post short, ephemeral content that disappears after 24 hours. As this is a Frontend project this is going to be client-side only. 
